@@ -1,0 +1,12 @@
+{"id": "bug-fetch", "category": "coding", "text": "Halo AI, sebenarnya menurut saya pribadi tolong bantu saya jelaskan kenapa kode `fetch_data()` ini gk bs jalan bgt??? Terima kasih banyak sebelumnya."}
+{"id": "slang-refactor", "category": "coding", "text": "Min, jujurly file C:\\Users\\alkhaya\\app.py ini kyknya nyangkut pas di-run sm docker, tlong cekin n rapihin dgn menggunakan cara yg aman yaa!!"}
+{"id": "jaksel-api", "category": "jaksel", "text": "Basically gw prefer pake endpoint `/v1/users` which is lebih make sense utk app kita skrg, tp tolong bantu aku melakukan pengecekan terhadap error 500 nya."}
+{"id": "formal-summary", "category": "writing", "text": "Mohon maaf sebelumnya jika mengganggu, bisakah kamu membantu saya untuk memberikan ringkasan mengenai dokumen https://example.com/report secara rinci dan mendalam?"}
+{"id": "sql-query", "category": "data", "text": "Tolong bantu aku untuk membuat daftar mengenai query SQL di dalam tabel `orders` agar supaya bisa menghitung total omzet bulan kemarin tanpa duplikat."}
+{"id": "cs-reply", "category": "support", "text": "Halo kak, pada saat ini kami sedang melakukan pemeriksaan terhadap kendala login yg kakak alami, mohon tunggu dalam waktu dekat ya terima kasih sebelumnya."}
+{"id": "react-ui", "category": "coding", "text": "Knp komponen `<Card />` di `src/Card.tsx` jd gepeng bgt klo dibuka dr HP sih?? Padahal kmrn udah aman bgt wkwk."}
+{"id": "prompt-audit", "category": "ops", "text": "Sebenarnya menurut saya pribadi, di era digital saat ini kita harus melakukan analisis terhadap log error yg ada di `/var/log/nginx/error.log` dengan menggunakan script python."}
+{"id": "product-copy", "category": "marketing", "text": "Bisakah kamu bantu saya bikin caption IG utk produk \"Kamus AI\" yg nggak kaku, tp tetap menjelaskan manfaatnya secara jelas dan mudah dipahami?"}
+{"id": "cron-fix", "category": "ops", "text": "Bro, script backup `backup.sh` blm jalan krn permission di server msh kurang, gmn cara benerin nya ASAP biar nggak boncos kuota?"}
+{"id": "json-validate", "category": "coding", "text": "Tolong dong cekin apakah file `config.json` ini valid atau nggak, soalnya pas aku jalankan langsung eror tanpa pesan yg jelas."}
+{"id": "git-conflict", "category": "coding", "text": "Waduh, pas aku mau merge branch `main` sm `feature/auth` malah kena conflict di banyak file, hrs ngapain dlu biar nggak hilang kodenya?"}

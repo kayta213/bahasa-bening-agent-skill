@@ -1,0 +1,21 @@
+{
+  "name": "bahasa-bening-agent",
+  "description": "Six skills and zero-dependency Python CLI tools so AI agents natively understand Indonesian slang, chat abbreviations, and Jaksel code-switching while saving tokens on prompts, AGENTS.md/CLAUDE.md rules, and replies.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Alkhaya",
+    "url": "https://github.com/kayta213"
+  },
+  "homepage": "https://github.com/kayta213/bahasa-bening-agent-skill",
+  "repository": "https://github.com/kayta213/bahasa-bening-agent-skill",
+  "license": "MIT",
+  "keywords": [
+    "bahasa-indonesia",
+    "slang",
+    "token-optimization",
+    "prompt-compression",
+    "agents-md",
+    "claude-code",
+    "antigravity"
+  ]
+}

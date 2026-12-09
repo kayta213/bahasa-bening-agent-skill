@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "bahasa-bening-agent-skill",
+  "description": "Agent skills and local Python CLI tools for Indonesian slang comprehension and token efficiency.",
+  "owner": {
+    "name": "Alkhaya",
+    "url": "https://github.com/kayta213"
+  },
+  "plugins": [
+    {
+      "name": "bahasa-bening-agent",
+      "description": "Understand Indonesian chat slang/Jaksel code-switching natively and cut prompt and system-prompt token bloat.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/kayta213/bahasa-bening-agent-skill"
+    }
+  ]
+}
